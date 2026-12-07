@@ -1,6 +1,6 @@
 {
     "name": "Jinasena : SubModule : Reporting : Masterdata",
-    "version": "17.0.1.0.10",
+    "version": "17.0.1.0.11",
     "summary": (
         "Cross-cutting reporting masterdata for the Jinasena Odoo "
         "installation. Owns sales_report_type + sales_report_model - "

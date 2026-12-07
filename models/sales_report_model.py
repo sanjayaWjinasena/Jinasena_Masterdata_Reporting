@@ -110,7 +110,7 @@ class XSalesReportModel(models.Model):
     related_field_n589a = fields.One2many(
         "account.move.line",
         related="report_type.journal_items_id",
-        string="New Related Field",
+        string="New Related Field (n589a)",
         readonly=True,
     )
     related_field_nfrkz = fields.One2many(
@@ -124,25 +124,25 @@ class XSalesReportModel(models.Model):
     related_field_NsCKm = fields.One2many(
         "stock.move.line",
         related="report_type.sales_prod_purch_id",
-        string="New Related Field",
+        string="New Related Field (NsCKm)",
         readonly=True,
     )
     related_field_PaCjA = fields.One2many(
         "stock.move",
         related="report_type.production_variance_id",
-        string="New Related Field",
+        string="New Related Field (PaCjA)",
         readonly=True,
     )
     related_field_XCKXu = fields.One2many(
         "stock.move.line",
         related="report_type.slow_moving_item_id",
-        string="New Related Field",
+        string="New Related Field (XCKXu)",
         readonly=True,
     )
     related_field_bCtVj = fields.One2many(
         "stock.move.line",
         related="report_type.prod_summary_split_id",
-        string="New Related Field",
+        string="New Related Field (bCtVj)",
         readonly=True,
     )
     related_field_oeTJK = fields.One2many(
